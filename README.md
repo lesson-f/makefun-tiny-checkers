@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/lesson-f/makefun-tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/lesson-f/makefun-tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Deterministic 36-bit ghost-square bitboard checkers engine in <= 4 KB of Python: PVS alpha-beta with transposition table, LMR, safe NNUE reverse futility & futility pruning, killer/history ordering, and a 20-unit Gen-3 Dual-Perspective SCReLU SWAR-NNUE evaluated via single big-integer arithmetic.
+Deterministic 36-bit ghost-square bitboard checkers engine in <= 4 KB of Python: PVS alpha-beta with transposition table, LMR, safe NNUE reverse futility & futility pruning, killer/history ordering, and a 16-unit 4-bucket Gen-16 Dual-Perspective 16-bit SCReLU SWAR-NNUE evaluated via single big-integer arithmetic.
 
 ## Run it
 
